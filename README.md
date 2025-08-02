@@ -1,16 +1,26 @@
-## Hi there 👋
+# 🌟 Project Title
 
-<!--
-**himangimaurya0-lgtm/himangimaurya0-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to **Project Title** — a brief description of what this project does or aims to do.
 
-Here are some ideas to get you started:
+![GitHub repo size](https://img.shields.io/github/repo-size/your-username/project-name)
+![GitHub issues](https://img.shields.io/github/issues/your-username/project-name)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/your-username/project-name)
+![GitHub license](https://img.shields.io/github/license/your-username/project-name)
+![GitHub last commit](https://img.shields.io/github/last-commit/your-username/project-name)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📌 Table of Contents
+
+- [About](#about)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Getting Started](#getting-started)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
+
+---
+
